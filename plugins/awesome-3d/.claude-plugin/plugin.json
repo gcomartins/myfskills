@@ -1,0 +1,23 @@
+{
+  "name": "awesome-3d",
+  "description": "3D images and films that look photographed, for any business, with the art direction already done: daylight, real matter, one idea, no toy look. You say what to show, for whom, the format, your colour and logo; it proposes the idea, fetches real materials with a clear licence, builds the scene at real scale in Blender Cycles, stops at a still for approval, and only then renders the final.",
+  "author": {
+    "name": "Guilherme Carneiro"
+  },
+  "homepage": "https://github.com/gcomartins/myfskills",
+  "keywords": [
+    "3d",
+    "blender",
+    "cycles",
+    "product-render",
+    "art-direction",
+    "materials",
+    "textures",
+    "pbr",
+    "lighting",
+    "animation",
+    "motion",
+    "three.js",
+    "marketing-assets"
+  ]
+}

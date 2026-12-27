@@ -1,0 +1,9 @@
+{
+  "metal": {"chrome": "ambientcg:Metal049A", "brushed-steel": "ambientcg:Metal009", "satin-steel": "ambientcg:Metal032", "titanium": "ambientcg:Metal059A", "gold": "ambientcg:Metal048A", "satin-copper": "ambientcg:Metal035", "aged-bronze": "ambientcg:Metal008", "black-painted-metal": "ambientcg:Metal029", "diamond-plate": "ambientcg:DiamondPlate001", "rusty-metal": "polyhaven:rusty_metal_02"},
+  "wood": {"oak": "polyhaven:oak_veneer_01", "rosewood": "polyhaven:rosewood_veneer1", "smoked-walnut": "polyhaven:smoked_walnut_veneer", "teak": "polyhaven:teak_veneer", "maple": "polyhaven:white_maple_veneer", "black-wood": "polyhaven:flamed_black_veneer", "bamboo": "polyhaven:bamboo_veneer", "plywood": "polyhaven:plywood", "varnished-dark-wood": "ambientcg:Wood067", "parquet": "ambientcg:WoodFloor051"},
+  "stone": {"white-marble": "ambientcg:Marble012", "black-marble": "ambientcg:Marble016", "green-marble": "ambientcg:Marble009", "travertine": "ambientcg:Travertine009", "white-onyx": "ambientcg:Onyx015", "honey-onyx": "ambientcg:Onyx007", "grey-granite": "ambientcg:Granite002A", "terrazzo": "ambientcg:Terrazzo005", "dark-rock": "ambientcg:Rock031", "sandstone": "polyhaven:sandstone_cracks", "smooth-concrete": "ambientcg:Concrete034"},
+  "fabric and leather": {"black-leather": "ambientcg:Leather026", "brown-leather": "polyhaven:brown_leather", "velvet": "polyhaven:velour_velvet", "linen": "polyhaven:rough_linen", "satin": "polyhaven:crepe_satin", "carbon-fibre": "ambientcg:Fabric004"},
+  "other": {"porcelain": "ambientcg:Porcelain001", "rubber": "ambientcg:Rubber004", "paper": "ambientcg:Paper001"},
+  "glass wear (roughness for kit.glass)": {"fingerprints": "ambientcg:Fingerprints006", "smudges": "ambientcg:SurfaceImperfections003", "scratches": "ambientcg:Scratches003", "wet": "ambientcg:SurfaceImperfections011"},
+  "light": {"studio": "polyhaven:studio_small_09"}
+}
